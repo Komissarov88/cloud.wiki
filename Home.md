@@ -1,6 +1,7 @@
 Welcome to the cloud wiki!
 1. Download sequence
-``          Client                                    Server
+`          
+         Client                                    Server
 
     DOWNLOAD_REQUEST                ->
     (server side path)
@@ -17,4 +18,4 @@ Welcome to the cloud wiki!
                                               (ChunkedWriteHandler)
                                                       |
                                               close connection
-``
+`
